@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/chlwn/CardioCare/mlruns/1/models/m-c76971276d474bd7ae8c35f38f2d2c40/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-c76971276d474bd7ae8c35f38f2d2c40
+model_size_bytes: 762
+model_uuid: m-c76971276d474bd7ae8c35f38f2d2c40
+prompts: null
+run_id: 1ebd628b61ca4ca3b24756b9eb1e1659
+utc_time_created: '2026-05-23 06:51:48.060485'
